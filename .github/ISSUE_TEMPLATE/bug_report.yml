@@ -76,8 +76,6 @@ body:
       options:
         - "22.x (LTS)"
         - "20.x (LTS)"
-        - "18.x (LTS)"
-        - "16.x"
         - "Other (specify in additional context)"
     validations:
       required: true
